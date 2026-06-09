@@ -1,1 +1,1 @@
-# flywithiqbal.bad.com
+# flywithiqbal.bd.com
